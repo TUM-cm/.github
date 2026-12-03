@@ -730,32 +730,32 @@
         </g>
         <g id="Chips" stroke-width="1" fill-rule="evenodd">
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="229.4" y="298.4" width="55" height="22" rx="5"></rect>
-            <text id="Edge" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+            <text id="Edge" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
                 <tspan x="236.464819" y="314.4">Edge</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="213.4" y="440.5" width="66" height="22" rx="5"></rect>
-            <text id="5G/6G" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+            <text id="5G/6G" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
                 <tspan x="220.624243" y="456.5">5G/6G</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="59.5" y="447.5" width="49" height="22" rx="5"></rect>
-            <text id="TSN" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+            <text id="TSN" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
                 <tspan x="66.5" y="463.5">TSN</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="338.1" y="351.1" width="112" height="23" rx="5"></rect>
-            <text id="The-Internet" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="18.2" font-weight="normal" fill="#FFFFFF">
+            <text id="The-Internet" font-family="Helvetica, Arial, sans-serif" font-size="18.2" font-weight="normal" fill="#FFFFFF">
                 <tspan x="344.531982" y="368.6">The Internet</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="483.5" y="455.1" width="120" height="39" rx="5"></rect>
-            <text id="Edge-Orchestration" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+            <text id="Edge-Orchestration" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
                 <tspan x="523.064819" y="470.6">Edge</tspan>
                 <tspan x="490.978638" y="490.6">Orchestration</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="407" y="501" width="61" height="22" rx="5"></rect>
-            <text id="Cloud" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+            <text id="Cloud" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
                 <tspan x="415.138062" y="517">Cloud</tspan>
             </text>
         </g>
-        <g id="Labels" stroke-width="1" fill-rule="evenodd" fill="#FFFFFF" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-weight="normal">
+        <g id="Labels" stroke-width="1" fill-rule="evenodd" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-weight="normal">
             <text id="Industrial-Applications" font-size="21">
                 <tspan x="31.8950195" y="243.5">Industrial</tspan>
                 <tspan x="17.8830566" y="268.5">Applications</tspan>
@@ -780,7 +780,7 @@
             </text>
         </g>
         <rect id="Slogan-Band" fill="#3070B3" fill-rule="evenodd" x="0" y="538" width="1400" height="92"></rect>
-        <text id="We-build-systems-that-connect-everything-everywhere!" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="45" font-weight="bold" fill="#FFFFFF">
+        <text id="We-build-systems-that-connect-everything-everywhere!" font-family="Helvetica, Arial, sans-serif" font-size="45" font-weight="bold" fill="#FFFFFF">
             <tspan x="109.214844" y="601">We build systems that connect everything everywhere!</tspan>
         </text>
     </g>
