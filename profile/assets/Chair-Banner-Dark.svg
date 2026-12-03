@@ -730,58 +730,58 @@
         </g>
         <g id="Chips" stroke-width="1" fill-rule="evenodd">
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="229.4" y="298.4" width="55" height="22" rx="5"></rect>
-            <text id="Edge" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-size="17.5" font-weight="normal" fill="#FFFFFF">
-                <tspan x="236.64375" y="314.9">Edge</tspan>
+            <text id="Edge" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+                <tspan x="236.464819" y="314.4">Edge</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="213.4" y="440.5" width="66" height="22" rx="5"></rect>
-            <text id="5G/6G" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-size="17.5" font-weight="normal" fill="#FFFFFF">
-                <tspan x="220.47375" y="457">5G/6G</tspan>
+            <text id="5G/6G" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+                <tspan x="220.624243" y="456.5">5G/6G</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="59.5" y="447.5" width="49" height="22" rx="5"></rect>
-            <text id="TSN" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-size="17.5" font-weight="normal" fill="#FFFFFF">
-                <tspan x="66.99" y="464">TSN</tspan>
+            <text id="TSN" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+                <tspan x="66.5" y="463.5">TSN</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="338.1" y="351.1" width="112" height="23" rx="5"></rect>
-            <text id="The-Internet" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-size="18.2" font-weight="normal" fill="#FFFFFF">
-                <tspan x="345.2239" y="368.6">The Internet</tspan>
+            <text id="The-Internet" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="18.2" font-weight="normal" fill="#FFFFFF">
+                <tspan x="344.531982" y="368.6">The Internet</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="483.5" y="455.1" width="120" height="39" rx="5"></rect>
-            <text id="Edge-Orchestration" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-size="17.5" font-weight="normal" fill="#FFFFFF">
-                <tspan x="523.24375" y="471.6">Edge</tspan>
-                <tspan x="490.50125" y="488.6">Orchestration</tspan>
+            <text id="Edge-Orchestration" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+                <tspan x="523.064819" y="470.6">Edge</tspan>
+                <tspan x="490.978638" y="490.6">Orchestration</tspan>
             </text>
             <rect id="Chip" fill-opacity="0.850980392" fill="#0B2550" x="407" y="501" width="61" height="22" rx="5"></rect>
-            <text id="Cloud" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-size="17.5" font-weight="normal" fill="#FFFFFF">
-                <tspan x="414.16375" y="517.5">Cloud</tspan>
+            <text id="Cloud" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#FFFFFF">
+                <tspan x="415.138062" y="517">Cloud</tspan>
             </text>
         </g>
-        <g id="Labels" stroke-width="1" fill-rule="evenodd" fill="#FFFFFF" font-family="TUMNeueHelvetica-Regular, TUM Neue Helvetica" font-weight="normal">
+        <g id="Labels" stroke-width="1" fill-rule="evenodd" fill="#FFFFFF" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-weight="normal">
             <text id="Industrial-Applications" font-size="21">
-                <tspan x="30.5235" y="242.5">Industrial</tspan>
-                <tspan x="15.5505" y="263.5">Applications</tspan>
+                <tspan x="31.8950195" y="243.5">Industrial</tspan>
+                <tspan x="17.8830566" y="268.5">Applications</tspan>
             </text>
             <text id="LEO-Constellations" font-size="21">
-                <tspan x="148.1515" y="107.4">LEO Constellations</tspan>
+                <tspan x="148.119385" y="110.4">LEO Constellations</tspan>
             </text>
             <text id="Space-CDN" font-size="21">
-                <tspan x="466.181" y="146">Space CDN</tspan>
+                <tspan x="466.162256" y="149">Space CDN</tspan>
             </text>
             <text id="Lunar-Communication" font-size="21">
-                <tspan x="730.702" y="113">Lunar</tspan>
-                <tspan x="635.383" y="134">Communication</tspan>
+                <tspan x="731.790039" y="114">Lunar</tspan>
+                <tspan x="639.607422" y="139">Communication</tspan>
             </text>
             <text id="Space-Networking" font-size="24">
-                <tspan x="760.276" y="309.5">Space</tspan>
-                <tspan x="733.18" y="333.5">Networking</tspan>
+                <tspan x="761.474609" y="310.5">Space</tspan>
+                <tspan x="735.476562" y="339.5">Networking</tspan>
             </text>
             <text id="Interplanetary-Communication" font-size="21">
-                <tspan x="924.035" y="310.4">Interplanetary</tspan>
-                <tspan x="914.0915" y="331.4">Communication</tspan>
+                <tspan x="925.695166" y="311.4">Interplanetary</tspan>
+                <tspan x="916.953711" y="336.4">Communication</tspan>
             </text>
         </g>
         <rect id="Slogan-Band" fill="#3070B3" fill-rule="evenodd" x="0" y="538" width="1400" height="92"></rect>
-        <text id="We-build-systems-that-connect-everything-everywhere!" font-family="TUMNeueHelvetica-Bold, TUM Neue Helvetica" font-size="45" font-weight="bold" fill="#FFFFFF">
-            <tspan x="116.1925" y="593.5">We build systems that connect everything everywhere!</tspan>
+        <text id="We-build-systems-that-connect-everything-everywhere!" font-family="'TUM Neue Helvetica', Helvetica, Arial, sans-serif" font-size="45" font-weight="bold" fill="#FFFFFF">
+            <tspan x="109.214844" y="601">We build systems that connect everything everywhere!</tspan>
         </text>
     </g>
 </svg>
