@@ -729,17 +729,17 @@
             </g>
         </g>
         <g id="Chips" stroke-width="1" fill-rule="evenodd">
-            <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="229.9" y="298.9" width="54" height="21" rx="5"></rect>
+            <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="229.9" y="282.814804" width="54" height="21" rx="5"></rect>
             <text id="Edge" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#0E2A47">
-                <tspan x="236.464819" y="314.4">Edge</tspan>
+                <tspan x="236.464819" y="298.314804">Edge</tspan>
             </text>
             <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="213.9" y="441" width="65" height="21" rx="5"></rect>
             <text id="5G/6G" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#0E2A47">
                 <tspan x="220.624243" y="456.5">5G/6G</tspan>
             </text>
-            <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="60" y="448" width="48" height="21" rx="5"></rect>
+            <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="49.9" y="456.195" width="48" height="21" rx="5"></rect>
             <text id="TSN" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#0E2A47">
-                <tspan x="66.5" y="463.5">TSN</tspan>
+                <tspan x="56.4" y="471.695">TSN</tspan>
             </text>
             <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="338.6" y="351.6" width="111" height="22" rx="5"></rect>
             <text id="The-Internet" font-family="Helvetica, Arial, sans-serif" font-size="18.2" font-weight="normal" fill="#0E2A47">
@@ -754,12 +754,13 @@
             <text id="Cloud" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#0E2A47">
                 <tspan x="415.138062" y="517">Cloud</tspan>
             </text>
+            <rect id="Chip" stroke="#B9CFE6" fill="#FFFFFF" x="58.25" y="254.606667" width="108" height="38" rx="5"></rect>
+            <text id="Edge-Orchestration" font-family="Helvetica, Arial, sans-serif" font-size="17.5" font-weight="normal" fill="#0E2A47">
+                <tspan x="76.7458496" y="269.606667">Industrial</tspan>
+                <tspan x="65.0692139" y="289.606667">Applications</tspan>
+            </text>
         </g>
         <g id="Labels" stroke-width="1" fill-rule="evenodd" fill="#0E2A47" font-family="Helvetica, Arial, sans-serif" font-weight="normal">
-            <text id="Industrial-Applications" font-size="21">
-                <tspan x="31.8950195" y="243.5">Industrial</tspan>
-                <tspan x="17.8830566" y="268.5">Applications</tspan>
-            </text>
             <text id="LEO-Constellations" font-size="21">
                 <tspan x="148.119385" y="110.4">LEO Constellations</tspan>
             </text>
@@ -775,8 +776,8 @@
                 <tspan x="735.476562" y="339.5">Networking</tspan>
             </text>
             <text id="Interplanetary-Communication" font-size="21">
-                <tspan x="925.695166" y="311.4">Interplanetary</tspan>
-                <tspan x="916.953711" y="336.4">Communication</tspan>
+                <tspan x="900.695166" y="311.4">Interplanetary</tspan>
+                <tspan x="891.953711" y="336.4">Communication</tspan>
             </text>
         </g>
         <rect id="Slogan-Band" fill="#3070B3" fill-rule="evenodd" x="0" y="538" width="1400" height="92"></rect>
