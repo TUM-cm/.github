@@ -3,6 +3,11 @@
   <img alt="TUM logo, the name of the Chair of Connected Mobility, and a space-time diagram of a message passing between mobile nodes" src="https://raw.githubusercontent.com/TUM-cm/.github/main/profile/assets/banner-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TUM-cm/.github/main/profile/assets/Chair-Banner-Dark.svg">
+  <img alt="Illustration of networks on Earth linked by satellites to the Moon and another planet, with the slogan: We build systems that connect everything everywhere!" src="https://raw.githubusercontent.com/TUM-cm/.github/main/profile/assets/Chair-Banner-Light.svg" width="100%">
+</picture>
+
 We are the [Chair of Connected Mobility](https://www.ce.cit.tum.de/cm/home/) at the Technical University of Munich. We study networked systems, applications, and services for mobile users. Much of our work is about how mobile devices connect to cloud services and how services can run locally on their own. We care about robustness, quality of experience, and user privacy.
 
 The chair is led by [Prof. Dr.-Ing. Jörg Ott](https://www.ce.cit.tum.de/cm/research-group/joerg-ott/). Meet the rest of the [research group](https://www.ce.cit.tum.de/cm/research-group/) on our website.
